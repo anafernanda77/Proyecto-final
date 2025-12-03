@@ -1,0 +1,114 @@
+:root {
+    --beige: #50412c;
+    --beige-light: #f2e5d0;
+    --brown: #000000;
+    --brown-dark: #A3876A;
+    --coffee: #e6ccb0;
+    --text: #624936;
+    --white: #c48181;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--beige-light);
+    color: var(--text);
+    margin: 0;
+}
+
+.navbar {
+    background: var(--white);
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: var(--coffee);
+}
+
+.nav-link { color: #e6ccb0; font-weight:500; margin-left:12px; }
+.nav-link:hover { color: var(--brown-dark) !important; }
+
+.hero {
+    background: url('img/Food\ Aesthetic.jpg') center/cover no-repeat;
+    height: 320px;
+    position: relative;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.45);
+    width: 100%;
+    height: 100%;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color: white;
+    text-align:center;
+}
+
+.hero-overlay h1, .hero-overlay h2 { font-size: clamp(20px, 3.5vw, 40px); margin:0; font-weight:600; }
+.hero-overlay p { margin-top:8px; font-size: 16px; opacity:0.95; }
+
+.section-rounded {
+    background: var(--white);
+    padding: 32px;
+    border-radius: 20px;
+    margin-top: -60px;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.06);
+}
+
+.menu-card {
+    background: white;
+    padding: 14px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transition: transform .22s ease;
+    text-align:center;
+}
+
+.menu-card:hover { transform: translateY(-6px); }
+
+.menu-card img {
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.menu-card h4 { margin-top:10px; font-weight:600; }
+.menu-card p { color:#000000; font-size:14px; margin-bottom:6px; }
+.price { color: var(--coffee); font-weight:700; font-size:16px; }
+
+.btn-main {
+    background: var(--brown);
+    border: none;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 22px;
+    font-size: 15px;
+}
+
+.btn-main:hover { background: var(--brown-dark); }
+
+.promo-banner {
+    background: linear-gradient(90deg, #855d2f, #aa9478);
+    color: var(--coffee);
+    padding: 22px;
+    border-radius: 12px;
+    text-align:center;
+}
+
+footer { text-align:center; padding:34px 0; color:var(--coffee); margin-top:40px; }
+
+
+@media (max-width: 767px) {
+    .hero { height: 220px; }
+    .section-rounded { margin-top: -40px; padding:20px; }
+}
